@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-|| SADHANA Y |  26018825  ||
+|| SADHANA Y | | 26018825  ||
 |---|---|---|---|
-|| 5.12.2026|| 26ODJO84  ||
+|| 5.12.2026|  | 26ODJO84  ||
 
 ---
 
