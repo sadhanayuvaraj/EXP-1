@@ -1,8 +1,7 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** Sadhana.Y | **Reg. No.:** 26018825  |
-|---|---|---|---|
-| **Date:** 5.12.2026 | **Batch / Section:**26ODJO84  |
+| Name: Sadhana.Y | Reg. No.: 26018825  |
+| Date:5.12.2026 | Batch / Section:**26ODJO84  |
 
 ---
 
